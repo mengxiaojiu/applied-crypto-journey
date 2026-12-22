@@ -1,0 +1,2 @@
+Applied cryptography is the art and science of keeping information secure in the real world.
+From HTTPS and SSH to digital signatures, math and code work together silently every day.
